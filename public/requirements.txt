@@ -1,0 +1,4 @@
+express
+natural
+node-fetch
+npm install $(cat requirements.txt)
